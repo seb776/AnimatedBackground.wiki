@@ -21,10 +21,10 @@ https://github.com/seb776/AnimatedBackground/blob/master/SavedBuilds/Debug.zip
 For getting back your background you can stop the service then reset your background or reboot.
 
 ### **You want to help ?**
-**You can leave a message or an issue on the repo.**
+**You can leave a message or an issue on the repo.
 Here a standard format for logging issues :
 - Copy "test.log" file content from the installation folder
 - Did you install in default location ?
 - What is your display(s) configuration ? (multiple ?, arrangement, resolutions)
 - Did it showed "normally" on your display configuration ?
-**Fill free to do pull requests**
+**Fill free to do pull requests
